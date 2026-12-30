@@ -1,35 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import ProjectCard from '../projects/ProjectCard';
+import { Link } from 'react-router-dom';
+import { featuredProjects } from '../../data/projects';
 
 const ProjectsSection: React.FC = () => {
-    const projectsData = [
-        {
-            id: 1,
-            name: 'Parqueadero',
-            description: 'Sistema de gestión de parqueadero con 20 espacios, costo de 100 pesos por minuto y almacenamiento local de datos. Interfaz completa para registrar entrada/salida de vehículos.',
-            technologies: ['Java', 'Swing', 'File I/O'],
-            status: 'Completado',
-            link: 'https://github.com/juandax777/Parqueadero',
-        },
-        {
-            id: 2,
-            name: 'Gestionador de Apuestas Deportes',
-            description: 'Aplicación para gestionar apuestas deportivas. Permite crear, consultar y gestionar apuestas con diferentes eventos y deportes.',
-            technologies: ['Java', 'OOP', 'UI/UX'],
-            status: 'Completado',
-            link: 'https://github.com/juandax777/Gestionador-de-Apuestas-Deportes',
-        },
-        {
-            id: 3,
-            name: 'ClaseSoftspring',
-            description: 'Proyecto de clase usando Spring Framework. Implementación de una aplicación backend con Spring Boot siguiendo buenas prácticas de arquitectura.',
-            technologies: ['Java', 'Spring Boot', 'Spring Framework'],
-            status: 'Completado',
-            link: 'https://github.com/juandax777/ClaseSoftspring',
-        },
-    ];
-
     const containerVariants = {
         hidden: { opacity: 0 },
         visible: {
@@ -44,7 +19,7 @@ const ProjectsSection: React.FC = () => {
     };
 
     return (
-        <section id="projects" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50 dark:from-slate-900 dark:to-slate-800">
+        <section id="projects" className="py-20 portfolio-surface">
             <motion.div
                 variants={containerVariants}
                 initial="hidden"
@@ -61,18 +36,17 @@ const ProjectsSection: React.FC = () => {
                         Mis <span className="gradient-text">Proyectos</span>
                     </h2>
                     <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-4">
-                        Proyectos destacados en IA, cloud computing y desarrollo backend que demuestran 
-                        mis capacidades técnicas y experiencia en soluciones escalables.
+                        Microservicios, integración continua y despliegue en la nube.
                     </p>
-                    <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full" />
+                    <div className="w-20 h-1 portfolio-surface mx-auto rounded-full" />
                 </motion.div>
 
                 {/* Projects Grid */}
                 <motion.div
                     variants={containerVariants}
-                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
+                    className="project-list mb-16"
                 >
-                    {projectsData.map((project) => (
+                    {featuredProjects.map((project) => (
                         <ProjectCard key={project.id} project={project} />
                     ))}
                 </motion.div>
@@ -83,8 +57,9 @@ const ProjectsSection: React.FC = () => {
                     className="text-center"
                 >
                     <p className="text-gray-600 dark:text-gray-400 mb-6">
-                        Explora mis 15 repositorios y contribuciones en GitHub.
+                        Consulta el catálogo de proyectos o explora mis repositorios en GitHub.
                     </p>
+                    <Link className="btn-outline inline-flex mb-3 mr-3" to="/projects">Todos los proyectos</Link>
                     <motion.a
                         href="https://github.com/juandax777"
                         target="_blank"

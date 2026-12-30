@@ -1,3 +1,5 @@
+/* Hallmark · dirección personalizada · portafolio editorial azul */
+/* La portada conecta el desarrollo, la automatización y la infraestructura. */
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
@@ -47,14 +49,7 @@
   }
 }
 
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
-  }
-  50% {
-    box-shadow: 0 0 30px rgba(59, 130, 246, 0.8);
-  }
-}
+
 
 @keyframes float {
   0%, 100% {
@@ -82,9 +77,7 @@
   animation: slideInRight 0.6s ease-out;
 }
 
-.animate-pulse-glow {
-  animation: pulse-glow 2s ease-in-out infinite;
-}
+
 
 .animate-float {
   animation: float 3s ease-in-out infinite;
@@ -92,7 +85,7 @@
 
 /* Global Styles */
 * {
-  @apply transition-colors duration-300;
+  box-sizing: border-box;
 }
 
 html {
@@ -115,7 +108,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Buttons */
 .btn {
-  @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+  @apply px-6 py-3 rounded-lg font-semibold transition-colors duration-300;
 }
 
 .btn-primary {
@@ -147,7 +140,7 @@ section {
 
 /* Gradient Text */
 .gradient-text {
-  @apply bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent;
+  color: inherit;
 }
 
 /* Glass Effect */
@@ -173,17 +166,6 @@ input, textarea, select {
   @apply bg-gray-400 dark:bg-slate-700 rounded-lg hover:bg-gray-500 dark:hover:bg-slate-600;
 }
 
-/* Section continuation hint */
-.section-fade-bottom {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 6rem;
-  background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.9) 70%, rgba(255,255,255,1) 100%);
-  pointer-events: none;
-}
-
 /* Scroll indicator */
 .scroll-indicator {
   position: fixed;
@@ -199,10 +181,10 @@ input, textarea, select {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255,255,255,0.95);
+  background: var(--panel);
   border-radius: 9999px;
-  box-shadow: 0 6px 20px rgba(16,24,40,0.08);
-  color: #0f172a;
+  border: 1px solid var(--edge);
+  color: var(--ink);
 }
 
 .scroll-indicator .chev:hover {
@@ -210,10 +192,212 @@ input, textarea, select {
 }
 
 .scroll-indicator .chev .icon {
-  animation: float 2.2s ease-in-out infinite;
+  transition: transform 160ms ease;
 }
 
-@media (prefers-color-scheme: dark) {
-  .section-fade-bottom { display: none; }
-  .scroll-indicator .chev { background: rgba(15,23,37,0.9); color: #f8fafc; }
+
+:root {
+  color-scheme: light;
+  --page: #f4f7fc;
+  --panel: #fafdff;
+  --edge: #c4d2e4;
+  --ink: #14243c;
+  --muted: #435979;
+  --accent: #144db3;
+  --action: #194fbc;
+  --action-hover: #153f93;
+  --action-ink: #f2f7ff;
+  --hero-blue: #103ec4;
+  --hero-ink: #f3f7ff;
+  --hero-muted: #dce8ff;
+  --hero-rule: #7097fa;
+  --hero-button-ink: #10328c;
+  --main-font: system-ui, sans-serif;
+  --code-font: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #080f1e;
+  --panel: #101c31;
+  --edge: #293c59;
+  --ink: #eaf2ff;
+  --muted: #a8b9d3;
+  --accent: #8abaff;
+  --action: #91bcff;
+  --action-hover: #b7d4ff;
+  --action-ink: #08162d;
+
+}
+
+html, body { overflow-x: clip; }
+body { background: var(--page); color: var(--ink); font-family: var(--main-font); }
+section[id] { scroll-margin-top: 5rem; }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.portfolio-header {
+  background: var(--page);
+  border-bottom: 1px solid var(--edge);
+}
+
+.portfolio-surface { background: var(--panel); }
+.portfolio-header .portfolio-surface { background: var(--action); color: var(--action-ink); }
+main > div > section[id] { color: var(--ink); background: var(--page); border-top: 1px solid var(--edge); }
+main section[id] h2 + .portfolio-surface,
+main section[id] h2 ~ .portfolio-surface { background: var(--accent); height: 2px; }
+main section[id] h2 { letter-spacing: -.035em; }
+main section[id] .shadow-md { box-shadow: none; }
+main section[id] .shadow-md:hover { box-shadow: none; }
+
+.btn-primary, .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .625rem;
+  min-height: 2.75rem;
+  border-radius: .5rem;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+html .btn-primary { background: var(--action); color: var(--action-ink); box-shadow: none; }
+html .btn-primary:hover { background: var(--action-hover); color: var(--action-ink); transform: none; box-shadow: none; }
+.btn-outline { border: 1px solid var(--edge); color: var(--ink); }
+.btn-outline:hover { background: var(--panel); color: var(--accent); }
+
+/* The introduction and its three paths share a single editorial spread. */
+.practice-hero {
+  background: var(--hero-blue);
+  color: var(--hero-ink);
+  padding-block: clamp(2.5rem, 6vw, 5rem) 0;
+}
+.practice-hero a { color: var(--hero-ink); }
+.practice-hero a:focus-visible { outline-color: var(--hero-ink); }
+.practice-opening {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr) auto;
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding-block-end: clamp(2.75rem, 6vw, 5rem);
+}
+.practice-identity {
+  border-top: 2px solid var(--hero-ink);
+  padding-top: 1rem;
+}
+.practice-identity p { font-size: 1.125rem; font-weight: 700; max-width: 16ch; }
+.practice-identity a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  margin-top: .65rem;
+  color: var(--hero-muted);
+  font-size: .875rem;
+}
+.practice-hero h1 {
+  font-size: clamp(3.5rem, 9.5vw, 8rem);
+  line-height: .89;
+  letter-spacing: -.085em;
+  text-wrap: initial;
+}
+.practice-intro {
+  max-width: 45ch;
+  margin-block: 1.65rem;
+  color: var(--hero-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+.profile-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+html .practice-hero .btn-primary {
+  background: var(--hero-ink);
+  color: var(--hero-button-ink);
+}
+html .practice-hero .btn-primary:hover { background: var(--hero-muted); }
+.practice-hero .btn-outline { border-color: var(--hero-rule); }
+.practice-hero .btn-outline:hover { background: var(--hero-ink); color: var(--hero-button-ink); }
+.practice-links { display: flex; flex-direction: column; gap: .25rem; }
+.practice-links a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--hero-rule);
+}
+.practice-links a:hover { background: var(--hero-ink); color: var(--hero-button-ink); }
+.practice-disciplines {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--hero-rule);
+}
+.practice-disciplines li + li { border-left: 1px solid var(--hero-rule); }
+.practice-discipline { display: flex; align-items: flex-start; gap: .75rem; padding: 1.25rem; }
+.practice-disciplines svg { flex: 0 0 auto; margin-top: .2rem; }
+.practice-disciplines strong, .practice-disciplines span span { display: block; }
+.practice-disciplines span span { font-size: .875rem; margin-top: .25rem; }
+
+main section[id] .container > :is(div, header):has(> h2) {
+  text-align: left;
+  margin-bottom: clamp(1.75rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 1rem;
+}
+main section[id] .container > div > h2 ~ .portfolio-surface { display: none; }
+main section[id] .container > div > h2 ~ p { margin-inline: 0; }
+.about-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 7vw, 6rem);
+  margin-bottom: clamp(3rem, 7vw, 6rem);
+}
+.about-editorial h3 { font-size: clamp(2rem, 4.7vw, 4rem); letter-spacing: -.055em; line-height: 1.04; }
+.about-editorial p { margin-top: 1.2rem; max-width: 46ch; }
+.about-editorial p, .about-editorial dd { color: var(--muted); line-height: 1.7; }
+.about-editorial dl > div { padding: 1rem 0; border-top: 1px solid var(--edge); }
+.about-editorial dt { color: var(--accent); font-weight: 700; }
+
+.project-index { padding-block: clamp(3rem, 8vw, 6rem); }
+.project-list { border-top: 1px solid var(--edge); }
+.project-entry {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.5fr) auto;
+  align-items: start;
+  gap: 1rem 2rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--edge);
+}
+.project-entry h3 { font-size: 1.25rem; }
+.project-entry p { color: var(--muted); }
+.project-entry .project-status { display: flex; align-items: center; gap: .4rem; font-size: .875rem; margin-top: .5rem; }
+.project-stack { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .75rem; color: var(--accent); font: .875rem var(--code-font); }
+.project-entry a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; color: var(--accent); }
+.project-entry a:hover { text-decoration: underline; }
+
+@media (max-width: 767px) {
+  .practice-opening, .practice-disciplines, .about-editorial, .project-entry { grid-template-columns: minmax(0, 1fr); }
+  .practice-identity { border-top: 0; padding-top: 0; }
+  .practice-identity p { max-width: none; }
+  .practice-hero h1 { font-size: clamp(3.3rem, 12vw, 6rem); }
+  .practice-links { flex-direction: row; }
+  .practice-disciplines li + li { border-left: 0; border-top: 1px solid var(--hero-rule); }
+  .practice-discipline { padding-inline: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+.technical-icon { background: var(--panel); border: 1px solid var(--edge); color: var(--ink); }
+.technical-icon svg { color: var(--accent); }
+
+.btn-primary:active, .btn-outline:active { transform: translateY(1px); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+
+.footer-mark { background: var(--action); color: var(--action-ink); }
+
+.cv-entry { grid-template-columns: minmax(0, .9fr) minmax(0, 1.5fr); }
+.cv-points { color: var(--muted); list-style: disc; padding-inline-start: 1.2rem; }
+.cv-points li + li { margin-top: .45rem; }
+@media (max-width: 767px) {
+  .cv-entry { grid-template-columns: minmax(0, 1fr); }
 }

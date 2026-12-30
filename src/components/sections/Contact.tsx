@@ -63,29 +63,25 @@ const Contact: React.FC = () => {
             label: 'Email',
             icon: FiMail,
             href: 'mailto:rozojuanm10@gmail.com',
-            value: 'rozojuanm10@gmail.com',
-            color: 'from-blue-500 to-blue-600',
+            value: 'rozojuanm10@gmail.com'
         },
         {
             label: 'Teléfono',
             icon: FiPhone,
             href: 'tel:+573224017526',
-            value: '+57 322 4017 526',
-            color: 'from-green-500 to-green-600',
+            value: '+57 322 4017 526'
         },
         {
             label: 'LinkedIn',
             icon: FiLinkedin,
             href: 'https://linkedin.com/in/juan-david-rozo-fer',
-            value: 'juan-david-rozo-fer',
-            color: 'from-blue-600 to-blue-700',
+            value: 'juan-david-rozo-fer'
         },
         {
             label: 'GitHub',
             icon: FiGithub,
             href: 'https://github.com/juandax777',
-            value: 'juandax777',
-            color: 'from-gray-700 to-gray-900',
+            value: 'juandax777'
         },
     ];
 
@@ -107,9 +103,9 @@ const Contact: React.FC = () => {
                         Ponte en <span className="gradient-text">Contacto</span>
                     </h2>
                     <p className="text-lg text-gray-600 dark:text-gray-400">
-                        ¿Tienes una oportunidad o pregunta? Me encantaría saber de ti.
+                        Hablemos de oportunidades junior en desarrollo de software, DevOps o cloud.
                     </p>
-                    <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full mt-4" />
+                    <div className="w-20 h-1 portfolio-surface mx-auto rounded-full mt-4" />
                 </motion.div>
 
                 {/* Content Grid */}
@@ -118,11 +114,11 @@ const Contact: React.FC = () => {
                     <motion.div
                         variants={itemVariants}
                     >
-                        <div className="bg-gradient-to-br from-gray-50 to-blue-50 dark:from-slate-900 dark:to-slate-800 rounded-lg p-8 shadow-lg">
+                        <div className="portfolio-surface rounded-lg p-8 shadow-lg">
                             <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">Envíame un mensaje</h3>
                             
                             <p className="text-gray-600 dark:text-gray-400 mb-8">
-                                ¿Tienes una oferta laboral, proyecto de colaboración, consulta o simplemente quieres saludar? 
+                                Cuéntame sobre el equipo, el rol o el proyecto.
                                 Completa el formulario y te responderé pronto.
                             </p>
 
@@ -133,8 +129,7 @@ const Contact: React.FC = () => {
                                 onClick={handleOpenForm}
                                 className="w-full btn-primary py-4 font-semibold text-lg flex items-center justify-center gap-2"
                             >
-                                <span>📝</span>
-                                Abrir Formulario de Contacto
+                                Abrir formulario
                             </motion.button>
 
                             <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">
@@ -168,16 +163,16 @@ const Contact: React.FC = () => {
                                         <motion.button
                                             key={idx}
                                             type="button"
-                                            whileHover={{ x: 10, boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}
+                                            whileHover={{ boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}
                                             onClick={() => {
                                                 void copyToClipboard(link.value, link.label);
                                             }}
-                                            className="flex w-full items-center gap-4 p-4 bg-white dark:bg-slate-900 rounded-lg shadow-md hover:shadow-lg transition-all border border-gray-200 dark:border-slate-700 text-left"
+                                            className="flex w-full items-center gap-4 p-4 bg-white dark:bg-slate-900 rounded-lg shadow-md hover:shadow-lg transition-colors border border-gray-200 dark:border-slate-700 text-left"
                                         >
                                             <motion.div
                                                 whileHover={{ rotate: 360 }}
                                                 transition={{ duration: 0.6 }}
-                                                className={`p-3 rounded-lg bg-gradient-to-br ${link.color}`}
+                                                className={`p-3 rounded-lg technical-icon`}
                                             >
                                                 <Icon className="w-6 h-6 text-white" />
                                             </motion.div>
@@ -201,13 +196,13 @@ const Contact: React.FC = () => {
                                         href={link.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        whileHover={{ x: 10, boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}
-                                        className="flex w-full items-center gap-4 p-4 bg-white dark:bg-slate-900 rounded-lg shadow-md hover:shadow-lg transition-all border border-gray-200 dark:border-slate-700 text-left"
+                                        whileHover={{ boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}
+                                        className="flex w-full items-center gap-4 p-4 bg-white dark:bg-slate-900 rounded-lg shadow-md hover:shadow-lg transition-colors border border-gray-200 dark:border-slate-700 text-left"
                                     >
                                         <motion.div
                                             whileHover={{ rotate: 360 }}
                                             transition={{ duration: 0.6 }}
-                                            className={`p-3 rounded-lg bg-gradient-to-br ${link.color}`}
+                                            className={`p-3 rounded-lg technical-icon`}
                                         >
                                             <Icon className="w-6 h-6 text-white" />
                                         </motion.div>

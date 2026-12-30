@@ -12,10 +12,10 @@ const Home: React.FC = () => {
         <div>
             <Hero />
             <About />
-            <Skills />
             <Experience />
             <Certificates />
             <ProjectsSection />
+            <Skills />
             <Contact />
         </div>
     );

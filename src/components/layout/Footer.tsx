@@ -1,8 +1,11 @@
 import React from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FiLinkedin, FiGithub, FiMail, FiArrowUp } from 'react-icons/fi';
 
 const Footer: React.FC = () => {
+    const { pathname } = useLocation();
+    const home = pathname === '/' ? '' : '/';
     const scrollToTop = () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     };
@@ -24,18 +27,18 @@ const Footer: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
                     {/* Brand */}
                     <motion.div
-                        initial={{ x: -20, opacity: 0 }}
-                        whileInView={{ x: 0, opacity: 1 }}
+                        initial={{ opacity: 0 }}
+                        whileInView={{ opacity: 1 }}
                         transition={{ duration: 0.5 }}
                     >
                         <div className="flex items-center gap-2 font-bold text-xl mb-4">
-                            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm">
+                            <div className="w-8 h-8 rounded-full footer-mark flex items-center justify-center text-sm">
                                 JR
                             </div>
                             <span>Juan Rozo</span>
                         </div>
                         <p className="text-gray-400 text-sm">
-                            Ingeniero de Sistemas enfocado en transformar datos complejos en decisiones estratégicas.
+                            Perfil junior en desarrollo de software, DevOps y computación en la nube.
                         </p>
                     </motion.div>
 
@@ -48,22 +51,22 @@ const Footer: React.FC = () => {
                         <h3 className="font-bold mb-4">Enlaces Rápidos</h3>
                         <ul className="space-y-2 text-gray-400 text-sm">
                             <li>
-                                <a href="#about" className="hover:text-blue-400 transition-colors">
+                                <a href={home + "#about"} className="hover:text-blue-400 transition-colors">
                                     Sobre Mí
                                 </a>
                             </li>
                             <li>
-                                <a href="#experience" className="hover:text-blue-400 transition-colors">
+                                <a href={home + "#experience"} className="hover:text-blue-400 transition-colors">
                                     Experiencia
                                 </a>
                             </li>
                             <li>
-                                <a href="#projects" className="hover:text-blue-400 transition-colors">
+                                <a href={home + "#projects"} className="hover:text-blue-400 transition-colors">
                                     Proyectos
                                 </a>
                             </li>
                             <li>
-                                <a href="#contact" className="hover:text-blue-400 transition-colors">
+                                <a href={home + "#contact"} className="hover:text-blue-400 transition-colors">
                                     Contacto
                                 </a>
                             </li>
@@ -72,8 +75,8 @@ const Footer: React.FC = () => {
 
                     {/* Social Links */}
                     <motion.div
-                        initial={{ x: 20, opacity: 0 }}
-                        whileInView={{ x: 0, opacity: 1 }}
+                        initial={{ opacity: 0 }}
+                        whileInView={{ opacity: 1 }}
                         transition={{ duration: 0.5, delay: 0.2 }}
                     >
                         <h3 className="font-bold mb-4">Sígueme</h3>
@@ -83,6 +86,7 @@ const Footer: React.FC = () => {
                                 return (
                                     <motion.a
                                         key={link.label}
+                                        aria-label={link.label}
                                         href={link.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -113,6 +117,7 @@ const Footer: React.FC = () => {
                         {/* Scroll to Top */}
                         <motion.button
                             onClick={scrollToTop}
+                            aria-label="Volver arriba"
                             whileHover={{ scale: 1.1 }}
                             whileTap={{ scale: 0.9 }}
                             className="p-2 rounded-lg bg-gray-800 hover:bg-blue-600 text-gray-400 hover:text-white transition-colors"
@@ -129,7 +134,7 @@ const Footer: React.FC = () => {
                     transition={{ duration: 0.5, delay: 0.4 }}
                     className="text-center text-gray-500 text-xs mt-4"
                 >
-                    Hecho con <span className="text-red-500">❤️</span> usando React + Vite + Tailwind CSS
+                    Hecho con React, Vite y Tailwind CSS
                 </motion.p>
             </div>
         </motion.footer>

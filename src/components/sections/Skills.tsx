@@ -7,50 +7,42 @@ const Skills: React.FC = () => {
     {
       category: 'Lenguajes',
       icon: FiCode,
-      color: 'from-blue-500 to-blue-600',
       skills: ['Python', 'Java', 'C', 'SQL', 'JavaScript', 'TypeScript'],
     },
     {
-      category: 'Backend',
+      category: 'Software Engineering',
       icon: FiServer,
-      color: 'from-purple-500 to-purple-600',
-      skills: ['Spring Boot', 'APIs REST', 'Node.js', 'FastAPI'],
+      skills: ['FastAPI', 'Django', 'Spring Boot', 'Java 17', 'Maven', 'Microservicios', 'APIs REST'],
     },
     {
-      category: 'Datos & IA',
+      category: 'Automatización e integración',
       icon: FiCode,
-      color: 'from-pink-500 to-pink-600',
-      skills: ['Pandas', 'OpenCV', 'YOLO', 'Power BI', 'TensorFlow'],
+      skills: ['Python', 'GraphQL', 'RabbitMQ', 'Power Apps', 'Copilot Studio', 'Power BI'],
     },
     {
       category: 'Bases de Datos',
       icon: FiDatabase,
-      color: 'from-green-500 to-green-600',
-      skills: ['PostgreSQL', 'MySQL', 'Oracle', 'MongoDB'],
+      skills: ['PostgreSQL', 'MySQL', 'SQL', 'Planes de ejecución', 'Índices'],
     },
     {
-      category: 'Cloud',
+      category: 'Cloud Computing',
       icon: FiCloud,
-      color: 'from-orange-500 to-orange-600',
-      skills: ['AWS', 'GCP', 'Docker', 'Kubernetes'],
+      skills: ['AWS', 'Google Cloud', 'Docker', 'Docker Compose', 'Supabase Storage', 'Terraform básico'],
     },
     {
-      category: 'Agentes de IA',
+      category: 'Sistemas y operación',
       icon: FiCode,
-      color: 'from-cyan-500 to-cyan-600',
-      skills: ['Codex', 'GitHub Copilot', 'Claude AI'],
+      skills: ['Linux básico', 'Windows básico', 'Fundamentos de Kubernetes'],
     },
     {
-      category: 'Versionamiento',
+      category: 'DevOps',
       icon: FiGitBranch,
-      color: 'from-red-500 to-red-600',
-      skills: ['Git', 'GitHub'],
+      skills: ['Git', 'GitHub Actions', 'pytest', 'Ruff', 'Trivy', 'Integración continua'],
     },
     {
       category: 'Idiomas',
       icon: FiCode,
-      color: 'from-indigo-500 to-indigo-600',
-      skills: ['Español nativo', 'Inglés (B1)'],
+      skills: ['Español nativo', 'Inglés B1 (en formación)'],
     },
   ];
 
@@ -74,7 +66,7 @@ const Skills: React.FC = () => {
   };
 
   return (
-    <section id="skills" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50 dark:from-slate-900 dark:to-slate-800">
+    <section id="skills" className="py-20 portfolio-surface">
       <motion.div
         variants={containerVariants}
         initial="hidden"
@@ -90,7 +82,7 @@ const Skills: React.FC = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
             Mis <span className="gradient-text">Habilidades</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full" />
+          <div className="w-20 h-1 portfolio-surface mx-auto rounded-full" />
         </motion.div>
 
         {/* Skills Grid */}
@@ -105,17 +97,10 @@ const Skills: React.FC = () => {
                 key={catIdx}
                 variants={categoryVariants}
                 whileHover={{ y: -10 }}
-                className={`bg-white dark:bg-slate-800 rounded-xl p-8 shadow-md hover:shadow-2xl transition-all border border-gray-100 dark:border-slate-700`}
+                className={`bg-white dark:bg-slate-800 rounded-xl p-8 flex flex-col shadow-md hover:shadow-2xl transition-colors border border-gray-100 dark:border-slate-700`}
               >
                 {/* Category Header */}
                 <div className="flex items-center gap-4 mb-6">
-                  <motion.div
-                    whileHover={{ rotate: 360 }}
-                    transition={{ duration: 0.6 }}
-                    className={`p-3 rounded-lg bg-gradient-to-br ${category.color}`}
-                  >
-                    <IconComponent className="w-6 h-6 text-white" />
-                  </motion.div>
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white">
                     {category.category}
                   </h3>
@@ -131,12 +116,17 @@ const Skills: React.FC = () => {
                       key={idx}
                       variants={skillVariants}
                       whileHover="hover"
-                      className="px-4 py-2 rounded-lg bg-gradient-to-r from-gray-100 to-gray-200 dark:from-slate-700 dark:to-slate-600 text-gray-900 dark:text-white font-semibold text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-default"
+                      className="px-4 py-2 rounded-lg portfolio-surface text-gray-900 dark:text-white font-semibold text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-default"
                     >
                       {skill}
                     </motion.button>
                   ))}
                 </motion.div>
+                <div className="mt-auto pt-6 flex justify-end" aria-hidden="true">
+                  <span className="inline-flex p-3 rounded-lg technical-icon">
+                    <IconComponent className="w-6 h-6" />
+                  </span>
+                </div>
               </motion.div>
             );
           })}
@@ -171,7 +161,7 @@ const Skills: React.FC = () => {
                     initial={{ width: 0 }}
                     whileInView={{ width: `${skill.level}%` }}
                     transition={{ duration: 1, delay: idx * 0.1 }}
-                    className="h-full bg-gradient-to-r from-blue-500 to-purple-500 rounded-full"
+                    className="h-full portfolio-surface rounded-full"
                   />
                 </div>
               </motion.div>

@@ -1,10 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es" class="dark" data-theme="dark">
 <head>
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch {}
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Systems Engineer Portfolio</title>
-    <link rel="icon" type="image/svg+xml" href="/v3favicon.svg">
+    <title>Juan David Rozo Fernández | Software Engineering, DevOps y Cloud</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon-nube.svg">
 </head>
 <body>
     <div id="root"></div>

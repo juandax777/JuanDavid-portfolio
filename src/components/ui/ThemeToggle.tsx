@@ -1,4 +1,5 @@
 import React from 'react';
+import { FiSun, FiMoon } from 'react-icons/fi';
 import { useTheme } from '../../hooks/useTheme';
 
 const ThemeToggle: React.FC = () => {
@@ -11,9 +12,9 @@ const ThemeToggle: React.FC = () => {
             aria-label="Toggle theme"
         >
             {theme === 'dark' ? (
-                <span role="img" aria-label="Light mode">🌞</span>
+                <FiSun aria-hidden="true" />
             ) : (
-                <span role="img" aria-label="Dark mode">🌜</span>
+                <FiMoon aria-hidden="true" />
             )}
         </button>
     );

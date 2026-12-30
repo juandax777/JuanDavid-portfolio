@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 388" font-family="sans-serif">
+<rect width="776" height="388" rx="16" fill="#081326"/>
+<text x="24" y="32" fill="#F4F8FF" font-size="21" font-weight="700">Opciones de favicon</text>
+<text x="24" y="55" fill="#ABC6EF" font-size="14">Cada diseño a 64, 32 y 16 píxeles</text>
+<g transform="translate(24 76)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 15v23a10 10 0 0 1-20 0m28 11V15h9a8 8 0 0 1 0 16h-9m8 0 10 18"/></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 15v23a10 10 0 0 1-20 0m28 11V15h9a8 8 0 0 1 0 16h-9m8 0 10 18"/></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 15v23a10 10 0 0 1-20 0m28 11V15h9a8 8 0 0 1 0 16h-9m8 0 10 18"/></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">JR en bloque</text>
+    </g><g transform="translate(272 76)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16h17v22a10 10 0 0 1-20 0m26 11h11"/></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16h17v22a10 10 0 0 1-20 0m26 11h11"/></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16h17v22a10 10 0 0 1-20 0m26 11h11"/></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">J de terminal</text>
+    </g><g transform="translate(520 76)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m24 19-13 13 13 13m16-26 13 13-13 13"/></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m24 19-13 13 13 13m16-26 13 13-13 13"/></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m24 19-13 13 13 13m16-26 13 13-13 13"/></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">Corchetes de código</text>
+    </g><g transform="translate(24 228)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 49V15h15a9 9 0 0 1 0 18H20m13 0 14 16"/></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 49V15h15a9 9 0 0 1 0 18H20m13 0 14 16"/></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 49V15h15a9 9 0 0 1 0 18H20m13 0 14 16"/></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">R de Rozo</text>
+    </g><g transform="translate(272 228)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#F4F8FF" stroke="none" d="M17 49a11 11 0 0 1-1-22 16 16 0 0 1 30-3 13 13 0 0 1 1 25Z"/><path stroke="#1645CC" stroke-width="4.5" d="m27 29 6 6-6 6m10 0h5"/></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#F4F8FF" stroke="none" d="M17 49a11 11 0 0 1-1-22 16 16 0 0 1 30-3 13 13 0 0 1 1 25Z"/><path stroke="#1645CC" stroke-width="4.5" d="m27 29 6 6-6 6m10 0h5"/></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#1645CC"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#F4F8FF" stroke="none" d="M17 49a11 11 0 0 1-1-22 16 16 0 0 1 30-3 13 13 0 0 1 1 25Z"/><path stroke="#1645CC" stroke-width="4.5" d="m27 29 6 6-6 6m10 0h5"/></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">Nube con cursor</text>
+    </g><g transform="translate(520 228)">
+    <rect width="232" height="136" rx="12" fill="#14243D"/>
+    <g transform="translate(16 15)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18v28m0-8c0-7 18-2 18-16"/><g fill="#F4F8FF" stroke="none"><circle cx="23" cy="16" r="6"/><circle cx="23" cy="48" r="6"/><circle cx="41" cy="17" r="6"/></g></g></g>
+    <g transform="translate(105 41) scale(.5)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18v28m0-8c0-7 18-2 18-16"/><g fill="#F4F8FF" stroke="none"><circle cx="23" cy="16" r="6"/><circle cx="23" cy="48" r="6"/><circle cx="41" cy="17" r="6"/></g></g></g>
+    <g transform="translate(160 57) scale(.25)"><rect width="64" height="64" rx="13" fill="#0B1933"/><g fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18v28m0-8c0-7 18-2 18-16"/><g fill="#F4F8FF" stroke="none"><circle cx="23" cy="16" r="6"/><circle cx="23" cy="48" r="6"/><circle cx="41" cy="17" r="6"/></g></g></g>
+    <text x="16" y="109" fill="#F4F8FF" font-size="16">Rama de Git</text>
+    </g>
+</svg>
